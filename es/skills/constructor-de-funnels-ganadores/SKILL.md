@@ -215,7 +215,9 @@ con el que la página debe coincidir.
    garantía — aplica las reglas de integridad de `references/page-structure.md`.
 2. **Brief de copy** (`_research/brief.md`): mapea la oferta fuente + el ángulo
    ganador del anuncio sobre el orden de secciones probado. Opciones de titular
-   (3), el ángulo de cada sección, el stack de oferta, la garantía real, las
+   (3), cada una un RESULTADO SOÑADO clarísimo calificado contra las reglas del
+   titular (Hormozi + Sabri Suby) de `references/page-structure.md`; nunca un
+   método ni un eslogan. El ángulo de cada sección, el stack de oferta, la garantía real, las
    objeciones del FAQ.
 3. **Parte de `templates/sales-page.html` + `templates/funnel.config.js`**
    (la estructura probada, responsive en móvil, con cada sección y cada

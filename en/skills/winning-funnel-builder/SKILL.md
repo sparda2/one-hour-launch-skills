@@ -204,7 +204,9 @@ message the page must match.
    verifiable) or PLACEHOLDER. Numbers, testimonials, ratings, scarcity,
    guarantee — apply the integrity rules in `references/page-structure.md`.
 2. **Copy brief** (`_research/brief.md`): map the source offer + the winning
-   ad angle onto the proven section order. Headline options (3), each
+   ad angle onto the proven section order. Headline options (3), each one a
+   crystal-clear DREAM OUTCOME scored against the headline rules (Hormozi +
+   Sabri Suby) in `references/page-structure.md`; never a method or slogan. Each
    section's angle, the offer stack, the real guarantee, the FAQ objections.
 3. **Start from `templates/sales-page.html` + `templates/funnel.config.js`**
    (the proven structure, mobile-responsive, with every section and every

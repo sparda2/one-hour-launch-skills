@@ -5,7 +5,7 @@ This is the skeleton every generated page follows. It's reverse-engineered from 
 ## Section order (top → bottom)
 
 1. **Announcement bar (sticky).** One line: the core promise or the launch framing. Optional honest deadline (see integrity rules).
-2. **Hero.** Big specific headline (the outcome, tonight/this week, concrete), one-line subhead, the product mockup image, 3 trust chips (e.g. "instant access · one-time payment · <real> guarantee"), primary CTA. No price in the hero.
+2. **Hero.** Big, crystal-clear dream-outcome headline (see the headline rules below), one-line subhead, the product mockup image, 3 trust chips (e.g. "instant access · one-time payment · <real> guarantee"), primary CTA. No price in the hero.
 3. **Mechanism / "how it works".** The product shown as a system in 3 steps, each with a sub-image. Turns a PDF/app into a "machine that produces the outcome".
 4. **The uncomfortable truth / problem agitation.** Name the reader's current painful situation in their own words (scattered info, trial and error, wasted money). Mirrors the ad's hook.
 5. **What you achieve / outcome bullets.** The after-state, benefit-led, specific. Pairs each pain from §4 with its resolution.
@@ -22,9 +22,25 @@ This is the skeleton every generated page follows. It's reverse-engineered from 
 
 CTAs repeat about every 1.5 screens on a long page (the peptides page has 8). All primary CTAs point to the SAME next step (checkout). The copy of each CTA varies ("Get instant access", "I want this offer", "Get X for $Y").
 
+
+## Headline rules (Hormozi + Sabri Suby): the hero headline must pass all of them
+
+The headline has one job: make the right reader stop and think "that's exactly what I want." Clear beats clever, every time.
+
+1. **Lead with the dream outcome.** The after-state the buyer actually wants (Hormozi's *dream outcome*), in their words. Not the method, the product name or a slogan.
+   ❌ "Teach the calm choice before the meltdown" (a method) → ✅ "A calmer home, where your child knows what to do when big feelings hit" (the outcome).
+2. **Crystal clear in one read (5-second test).** A stranger who reads only the headline can say who it's for and what they get. No puns, metaphors, insider terms or branded method names in the H1 (Suby: clarity over cleverness). The branded mechanism goes in the subhead or §3.
+3. **Talk to one reader.** The avatar's own language, "you / your child", not "customers" or "users". If the headline doesn't name the audience, the pill/eyebrow above it does.
+4. **The subhead completes Hormozi's value equation** (value = dream outcome × perceived likelihood ÷ time delay × effort): how fast it starts (tonight / in 5 minutes), how little effort it takes, and why it works (the mechanism in one line). The headline sells the destination; the subhead removes the doubt.
+5. **Specific and concrete.** Numbers, time frames and real deliverables beat adjectives (Suby). Only claims the product can honestly support: no guaranteed results, no invented numbers. The integrity rules below still apply.
+6. **Short enough for the phone.** On a 390 px screen, headline + subhead + CTA fit on the first screen (aim for 8–14 words in the H1).
+7. **Message match.** Same promise as the winning ad's hook, reframed as the outcome.
+
+In the copy brief, write 3 headline options, score each against rules 1–5, pick the winner and log the other two as A/B tests in `_research/conversion-ideas.md`.
+
 ## Psychological triggers worth copying (used by the references)
 
-- **Specific, outcome-first headline** with a time frame ("your first protocol built tonight").
+- **Dream-outcome headline** (see the headline rules above) with a time frame in the subhead ("your first protocol built tonight").
 - **Mechanism naming** — give the method/app a branded name so it feels like a system, not a file.
 - **Value stacking** before the price, then a one-time price that feels small vs. the stack.
 - **Risk reversal** — a concrete, conditional guarantee ("if you haven't done X in N days, 100% back").

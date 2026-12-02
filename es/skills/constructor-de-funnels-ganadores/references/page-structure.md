@@ -5,7 +5,7 @@ Este es el esqueleto que sigue cada página generada. Está sacado de ingenierí
 ## Orden de las secciones (arriba → abajo)
 
 1. **Barra de anuncio (sticky).** Una línea: la promesa central o el marco del lanzamiento. Deadline honesto opcional (ver reglas de integridad).
-2. **Hero.** Titular grande y específico (el resultado, hoy/esta semana, concreto), un subtítulo de una línea, la imagen mockup del producto, 3 chips de confianza (p. ej. "acceso inmediato · pago único · garantía <real>"), CTA principal. Sin precio en el hero.
+2. **Hero.** Titular grande, clarísimo, de resultado soñado (ver las reglas del titular abajo), un subtítulo de una línea, la imagen mockup del producto, 3 chips de confianza (p. ej. "acceso inmediato · pago único · garantía <real>"), CTA principal. Sin precio en el hero.
 3. **Mecanismo / "cómo funciona".** El producto mostrado como un sistema en 3 pasos, cada uno con su sub-imagen. Convierte un PDF/app en una "máquina que produce el resultado".
 4. **La verdad incómoda / agitación del problema.** Nombra la situación dolorosa actual del lector con sus propias palabras (info dispersa, prueba y error, dinero perdido). Refleja el hook del anuncio.
 5. **Lo que logras / bullets de resultado.** El estado posterior, orientado al beneficio, específico. Empareja cada dolor del §4 con su solución.
@@ -22,9 +22,25 @@ Este es el esqueleto que sigue cada página generada. Está sacado de ingenierí
 
 Los CTA se repiten cada ~1,5 pantallas en una página larga (la de peptides tiene 8). Todos los CTA principales apuntan al MISMO siguiente paso (checkout). El texto de cada CTA varía ("Obtener acceso inmediato", "Quiero esta oferta", "Consigue X por $Y").
 
+
+## Reglas del titular (Hormozi + Sabri Suby): el titular del hero debe cumplirlas todas
+
+El titular tiene un solo trabajo: que el lector correcto se detenga y piense "eso es exactamente lo que quiero". Claro gana a ingenioso, siempre.
+
+1. **Abre con el resultado soñado.** El estado final que el comprador de verdad quiere (el *dream outcome* de Hormozi), con sus palabras. No el método, ni el nombre del producto, ni un eslogan.
+   ❌ "Teach the calm choice before the meltdown" (un método) → ✅ "A calmer home, where your child knows what to do when big feelings hit" (el resultado).
+2. **Clarísimo en una lectura (prueba de 5 segundos).** Un desconocido que solo lee el titular sabe para quién es y qué obtiene. Nada de juegos de palabras, metáforas, jerga ni nombres de método en el H1 (Suby: claridad antes que ingenio). El mecanismo con marca va en el subtítulo o en el §3.
+3. **Háblale a un solo lector.** El lenguaje del avatar, "tú / tu hijo", no "clientes" ni "usuarios". Si el titular no nombra a la audiencia, la píldora/eyebrow de arriba lo hace.
+4. **El subtítulo completa la ecuación de valor de Hormozi** (valor = resultado soñado × probabilidad percibida ÷ tiempo de espera × esfuerzo): qué tan rápido empieza (esta noche / en 5 minutos), qué poco esfuerzo cuesta y por qué funciona (el mecanismo en una línea). El titular vende el destino; el subtítulo quita la duda.
+5. **Específico y concreto.** Números, plazos y entregables reales le ganan a los adjetivos (Suby). Solo afirmaciones que el producto puede sostener con honestidad: sin resultados garantizados ni números inventados. Las reglas de integridad de abajo siguen aplicando.
+6. **Corto para el teléfono.** En una pantalla de 390 px, titular + subtítulo + CTA caben en la primera pantalla (apunta a 8–14 palabras en el H1).
+7. **Coherencia con el anuncio.** La misma promesa que el hook del anuncio ganador, reformulada como resultado.
+
+En el brief de copy, escribe 3 opciones de titular, califica cada una contra las reglas 1–5, elige la ganadora y anota las otras dos como pruebas A/B en `_research/conversion-ideas.md`.
+
 ## Gatillos psicológicos que vale la pena copiar (usados por las referencias)
 
-- **Titular específico y orientado al resultado** con marco temporal ("tu primer protocolo armado esta noche").
+- **Titular de resultado soñado** (ver las reglas del titular arriba) con el plazo en el subtítulo ("tu primer protocolo armado esta noche").
 - **Nombrar el mecanismo** — dale un nombre de marca al método/app para que se sienta un sistema, no un archivo.
 - **Apilar valor** antes del precio, luego un precio único que parece pequeño frente al stack.
 - **Reversión de riesgo** — una garantía concreta y condicional ("si en N días no hiciste X, 100% de vuelta").
