@@ -1,0 +1,21 @@
+# Safety patch: this repo is PUBLIC. Nothing private may ever be committed here.
+# Unreleased personal skills live in the private repo sparda2/claude-personal-skills (symlinked into .claude/skills).
+.claude/
+_diseno/
+reporte-analisis-skills.md
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+*credentials*
+*secrets*
+.claude.json
+.credentials.json
+cookies*
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
